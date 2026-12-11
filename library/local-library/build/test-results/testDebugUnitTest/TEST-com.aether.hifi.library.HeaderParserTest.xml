@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aether.hifi.library.HeaderParserTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-10T19:47:37.867Z" hostname="localhost" time="0.081">
+  <properties/>
+  <testcase name="aiff44100" classname="com.aether.hifi.library.HeaderParserTest" time="0.04"/>
+  <testcase name="flacHiRes" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <testcase name="wavRejectsCompressedAndGarbage" classname="com.aether.hifi.library.HeaderParserTest" time="0.014"/>
+  <testcase name="wavSkipsOddSizedChunkBeforeData" classname="com.aether.hifi.library.HeaderParserTest" time="0.006"/>
+  <testcase name="wavExtensible24In32" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <testcase name="wavFloat32" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <testcase name="flacCdQuality" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <testcase name="aiff96000With24BitAfterOddChunk" classname="com.aether.hifi.library.HeaderParserTest" time="0.002"/>
+  <testcase name="wavPcm16" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <testcase name="flacBehindId3Tag" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <testcase name="aiffRejectsGarbage" classname="com.aether.hifi.library.HeaderParserTest" time="0.0"/>
+  <testcase name="flacRejectsGarbageAndTruncation" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <testcase name="flacHighRateMonoDeepTotal" classname="com.aether.hifi.library.HeaderParserTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

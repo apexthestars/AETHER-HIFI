@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aether.hifi.core.common.LibraryGroupsTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-10T19:47:28.088Z" hostname="localhost" time="0.443">
+  <properties/>
+  <testcase name="bestQualityOfEmptyIsStandard" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.045"/>
+  <testcase name="missingAlbumFilesUnderUnknownAlbum" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.179"/>
+  <testcase name="albumQualityIsBestTrack" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.09"/>
+  <testcase name="groupsAreSortedIgnoringCase" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.004"/>
+  <testcase name="genresSplitOnSemicolonAndShareTracks" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.045"/>
+  <testcase name="artistsCountAlbumsAndAreCaseInsensitive" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.022"/>
+  <testcase name="albumsGroupByTitleAndArtistAndSortTracksByNumber" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.002"/>
+  <testcase name="foldersGroupTracksByTheirDirectory" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.021"/>
+  <testcase name="trackWithoutDocumentUriGoesToUnknownFolder" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.002"/>
+  <testcase name="unknownArtistBucket" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.007"/>
+  <testcase name="albumArtistWinsOverTrackArtist" classname="com.aether.hifi.core.common.LibraryGroupsTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

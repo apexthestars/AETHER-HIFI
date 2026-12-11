@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aether.hifi.core.common.RoutingPriorityTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-10T19:47:28.756Z" hostname="localhost" time="0.054">
+  <properties/>
+  <testcase name="sampleRateModeFallsBackToAutomatic" classname="com.aether.hifi.core.common.RoutingPriorityTest" time="0.009"/>
+  <testcase name="constructorRejectsDuplicatesAndMissing" classname="com.aether.hifi.core.common.RoutingPriorityTest" time="0.012"/>
+  <testcase name="decodeFallsBackToDefaultOnBadInput" classname="com.aether.hifi.core.common.RoutingPriorityTest" time="0.012"/>
+  <testcase name="moveUpAtTopAndMoveDownAtBottomAreNoOps" classname="com.aether.hifi.core.common.RoutingPriorityTest" time="0.002"/>
+  <testcase name="encodeDecodeRoundTrips" classname="com.aether.hifi.core.common.RoutingPriorityTest" time="0.011"/>
+  <testcase name="moveSwapsNeighbours" classname="com.aether.hifi.core.common.RoutingPriorityTest" time="0.001"/>
+  <testcase name="defaultOrderIsUsbInternalBluetooth" classname="com.aether.hifi.core.common.RoutingPriorityTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

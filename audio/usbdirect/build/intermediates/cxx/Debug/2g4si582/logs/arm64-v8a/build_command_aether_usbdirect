@@ -1,0 +1,4 @@
+/data/data/com.termux/files/usr/bin/ninja \
+  -C \
+  /data/data/com.termux/files/home/AETHER-HIFI/audio/usbdirect/.cxx/Debug/2g4si582/arm64-v8a \
+  aether_usbdirect
